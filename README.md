@@ -1,6 +1,6 @@
 # awesome-toki-pona
 
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 Toki Pona is a simple language with limited vocabuary, only 140 words. But it's more than that. It's a philosphy.
 
